@@ -1,0 +1,5 @@
+--- DATA REPORT ---
+Total people: 3
+Average age: 28.00
+Minimum age: 22
+Maximum age: 34
